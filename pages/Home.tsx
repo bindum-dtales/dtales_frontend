@@ -18,15 +18,15 @@ const Home: React.FC = () => {
   return (
     <main className="bg-[#F5F5F7]"> {/* Apple-like light gray background */}
       <SEO
-        title="Premier Marketing and Content Agency | DTALES Tech"
-        description="DTALES Tech is an AI-native Marketing and Content partner for B2B tech companies, delivering end-to-end GTM strategy, technical content, and AI-era search visibility that helps prospects find you, sales teams pitch you, and users understand your value."
+        title="Premier B2B Marketing and Content Agency | DTALES Tech"
+        description="DTALES Tech is a full-funnel Marketing and Content partner for B2B tech companies, delivering end-to-end GTM strategy, technical content, and AI-era search visibility that helps prospects find you, sales teams pitch you, and users understand your value."
         image={SITE_DEFAULT_IMAGE}
         breadcrumbs={[{ name: 'Home', url: buildRouteUrl('/') }]}
       >
         <AboutPageSchema
           path="/"
           name="About DTALES Tech"
-          description="DTALES Tech is an AI-native Marketing and Content partner for B2B tech companies, delivering end-to-end GTM strategy, technical content, and AI-era search visibility that helps prospects find you, sales teams pitch you, and users understand your value."
+          description="DTALES Tech is a full-funnel Marketing and Content partner for B2B companies, delivering end-to-end GTM strategy, technical content, and AI-era search visibility that helps prospects find you, sales teams pitch you, and users understand your value."
         />
       </SEO>
       <HeroSlider />
@@ -57,7 +57,7 @@ const Home: React.FC = () => {
                 viewport={{ once: true }}
                 transition={{ delay: 0.2 }}
               >
-                  DTALES Tech is an AI-native Marketing and Content partner for Technology Companies.
+                  DTALES Tech is a full-funnel Marketing and Content partner for B2B Companies.
               </motion.p>
               <motion.p
                 className="text-lg md:text-xl text-gray-600 leading-relaxed mt-6"
@@ -66,7 +66,7 @@ const Home: React.FC = () => {
                 viewport={{ once: true }}
                 transition={{ delay: 0.3 }}
               >
-                  Marketing for B2B Tech is complex. We understand technology and are experts at building Technical Content backed by strong Marketing Strategy. We simplify and present your ideas and concepts, for your prospects to find you, your sales team to pitch you, and your users to fully understand your value.
+                  Marketing for B2B is complex. We understand technology and are experts at building Technical Content backed by strong Marketing Strategy. We simplify and present your ideas and concepts, for your prospects to find you, your sales team to pitch you, and your users to fully understand your value.
               </motion.p>
               <motion.p
                 className="text-lg md:text-xl text-gray-600 leading-relaxed mt-6"
@@ -116,9 +116,9 @@ const Home: React.FC = () => {
                 <div className="w-14 h-14 bg-black text-white rounded-2xl flex items-center justify-center mb-8">
                   <Lightbulb size={28} />
                 </div>
-                <h3 className="text-3xl font-bold mb-4">Full-Stack Product Marketing</h3>
+                <h3 className="text-3xl font-bold mb-4">Full-Funnel Marketing & Lead Generation</h3>
                 <p className="text-lg text-gray-500 leading-relaxed">
-                    Your entire marketing function, without the headcount. We own the GTM Strategy, Campaign Planning, and Social Content from brief to distribution.
+                   A complete marketing team, without the headcount. We plan your GTM and campaigns, run your outreach, and hand interested buyers to your sales team.
                 </p>
              </div>
              <div className="flex justify-end mt-8">
@@ -168,7 +168,7 @@ const Home: React.FC = () => {
                 </div>
                 <h3 className="text-3xl font-bold mb-4">AI Search Visibility (SEO, GEO & AEO)</h3>
                 <p className="text-lg text-gray-500 leading-relaxed">
-                    We write for Perplexity, Gemini, and OpenAI Search, not 2019-era Google keywords. Your brand gets cited when high-intent buyers are comparing solutions.
+                    We fix your pages and add content AI can quote, so you show up on Google and in the AI answers your buyers trust. 
                 </p>
               </div>
               <div className="flex justify-end mt-8">
@@ -191,9 +191,9 @@ const Home: React.FC = () => {
                 <div className="w-14 h-14 rounded-2xl bg-slate-100 flex items-center justify-center mb-8">
                   <img src={icon3} alt="Technology icon" className="w-7 h-7 object-contain" />
                 </div>
-                <h3 className="text-3xl font-bold mb-4">Fully-Managed, AI-Powered Operations</h3>
+                <h3 className="text-3xl font-bold mb-4">Fully-Managed Marketing Operations</h3>
                 <p className="text-lg text-gray-500 leading-relaxed">
-                    We own the content supply chain end-to-end: Planning, Production, QA, and Publishing. 2,000-word technical article in under three hours, production cycle reduced from 14 days to 3.
+                    We plan, write, design, review and publish everything ourselves. You get one point of contact and a progress report every Monday.
                 </p>
               </div>
               <div className="flex justify-end mt-8">
